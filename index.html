@@ -1,0 +1,41 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحاج عبدالله السعيد السيد آمنه</title><meta name="theme-color" content="#10271F"><link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="tools"><button id="theme" type="button"></button></div>
+<nav aria-label="التنقل"><a href="#home">الرئيسية</a><a href="#story">سيرته</a><a href="#quran">القرآن</a><a href="#adhkar">الأذكار</a><a href="#dua">الدعاء</a></nav>
+<main>
+<header id="home" class="hero"><div class="intro">
+<h1>الحاج عبدالله<small>السعيد السيد آمنه</small></h1>
+<p>9 فبراير 1944 — 20 ديسمبر 2021</p>
+<p class="lead">«رجلٌ عُرف بطيبته وصدقه، وترك في القلوب أثرًا لا يُنسى.»</p>
+<a class="btn solid" href="#story">اكتشف سيرته</a> <a class="btn" href="#quran">استمع إلى القرآن</a></div>
+<img src="grandfather.png" alt="صورة الحاج عبدالله">
+<a class="scroll" href="#story" aria-label="مرر للأسفل"></a></header>
+
+<section id="story" class="story"><figure class="pin"><img id="thread" src="grandfather.png" alt=""></figure>
+<div><article><h2>سيرته</h2><p>وُلد الحاج عبدالله السعيد السيد آمنه في 9 فبراير 1944، ورحل في 20 ديسمبر 2021.</p><p>عرفه أهله ومجتمعه بالحاج عبدالله.</p></article>
+<article><p class="big">كان طيب القلب رحيمًا، صادقًا أمينًا، ودودًا كريمًا في معاملة الناس.</p></article>
+<article><p class="big">ثابتًا على الحق، لا يخشى إلا الله.</p></article></div></section>
+
+<section class="values"><h2>ما عُرف به</h2><ul><li>الطيبة</li><li>الصدق</li><li>الود</li><li>العدل</li><li>الثبات على الحق</li></ul><blockquote>لم يكن يُحابِي أحدًا في الحق.<small>ولو كان الحق على ابنه.</small></blockquote></section>
+
+<section id="quran"><h2>القرآن الكريم</h2><p>يحتاج إلى اتصال بالإنترنت.</p>
+<div class="player"><label>القارئ<select id="reciter"></select></label><label>السورة<select id="surah"></select></label>
+<audio id="audio" preload="none"></audio>
+<div class="controls"><button class="btn" id="prev">السابقة</button><button class="btn solid" id="play">تشغيل</button><button class="btn" id="next">التالية</button></div>
+<input id="seek" type="range" min="0" max="1000" value="0" aria-label="موضع التلاوة"><div class="times"><span id="cur">0:00</span><span id="status" role="status">جارٍ التحميل…</span><span id="dur">0:00</span></div>
+<label>الصوت<input id="vol" type="range" min="0" max="1" step=".05" value="1"></label><button class="btn" id="retry" hidden>إعادة المحاولة</button></div>
+<div id="text" class="naskh" tabindex="0" aria-label="نص السورة"></div></section>
+
+<section id="adhkar" class="sand"><h2>الأذكار</h2><div id="tabs" class="tabs"></div><ol id="list" class="naskh"></ol></section>
+
+<section class="tasbeeh"><h2>عداد الذكر</h2><select id="dhikr" aria-label="اختر الذكر"></select>
+<button id="count" aria-live="polite">0</button><p id="goal"></p><button class="btn" id="reset">تصفير</button><p>عدّك محفوظ على هذا الجهاز فقط.</p></section>
+
+<section id="dua" class="dua"><h2>الدعاء له</h2>
+<p class="naskh">اللهم اغفر له وارحمه، وعافه واعفُ عنه، وأكرم نزله، ووسع مدخله.<small>من حديث رواه مسلم</small></p>
+<p class="naskh">اللهم اجعل قبره روضةً من رياض الجنة، ونوّر له فيه، واجمعنا به في جنات النعيم.<small>دعاء عام</small></p></section>
+
+<section class="since"><img src="grandfather.png" alt="الحاج عبدالله"><div><h2>منذ رحيله</h2><div id="since"></div><p>رحمه الله رحمةً واسعة.</p><a class="btn" href="#home">العودة إلى الأعلى</a></div></section>
+</main><script src="app.js"></script></body></html>
